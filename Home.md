@@ -9,10 +9,9 @@ Welcome to the Advanced Date Calculator wiki!
 
 
    
-## Result
+## Result would be something like this
 
 ![](https://github.com/alichum77/AdvDateCalc/blob/master/wiki/2.png)
-
 
   
 
